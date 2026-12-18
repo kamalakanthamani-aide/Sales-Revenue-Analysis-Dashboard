@@ -1,0 +1,181 @@
+Order Date,Order ID,Product,Category,Region,Quantity,Unit Price,Revenue
+2025-01-08,ORD0001,Office Chair,Furniture,Bengaluru,2,8296.0,16592.0
+2025-02-15,ORD0002,Monitor,Electronics,Hyderabad,3,14326.0,42978.0
+2025-03-22,ORD0003,Smartphone,Electronics,Coimbatore,4,24000.0,96000.0
+2025-04-02,ORD0004,Desk,Furniture,Mumbai,5,12144.0,60720.0
+2025-05-09,ORD0005,Backpack,Accessories,Chennai,1,1638.4,1638.4
+2025-06-16,ORD0006,Headphones,Accessories,Bengaluru,2,2590.0,5180.0
+2025-07-23,ORD0007,Monitor,Electronics,Hyderabad,3,13978.0,41934.0
+2025-08-03,ORD0008,Smartphone,Electronics,Coimbatore,4,23424.0,93696.0
+2025-09-10,ORD0009,Desk,Furniture,Mumbai,5,11856.0,59280.0
+2025-10-17,ORD0010,Backpack,Accessories,Chennai,1,1600.0,1600.0
+2025-11-24,ORD0011,Headphones,Accessories,Bengaluru,2,2530.0,5060.0
+2025-12-04,ORD0012,Keyboard,Accessories,Hyderabad,3,1843.2,5529.6
+2025-01-11,ORD0013,Laptop,Electronics,Coimbatore,4,53872.0,215488.0
+2025-02-18,ORD0014,Desk,Furniture,Mumbai,5,11568.0,57840.0
+2025-03-25,ORD0015,Backpack,Accessories,Chennai,1,1561.6,1561.6
+2025-04-05,ORD0016,Headphones,Accessories,Bengaluru,2,2470.0,4940.0
+2025-05-12,ORD0017,Keyboard,Accessories,Hyderabad,3,1800.0,5400.0
+2025-06-19,ORD0018,Laptop,Electronics,Coimbatore,4,52624.0,210496.0
+2025-07-26,ORD0019,Office Chair,Furniture,Mumbai,5,8704.0,43520.0
+2025-08-06,ORD0020,Monitor,Electronics,Chennai,1,15022.0,15022.0
+2025-09-13,ORD0021,Headphones,Accessories,Bengaluru,2,2410.0,4820.0
+2025-10-20,ORD0022,Keyboard,Accessories,Hyderabad,3,1756.8,5270.4
+2025-11-27,ORD0023,Laptop,Electronics,Coimbatore,4,51376.0,205504.0
+2025-12-07,ORD0024,Office Chair,Furniture,Mumbai,5,8500.0,42500.0
+2025-01-14,ORD0025,Monitor,Electronics,Chennai,1,14674.0,14674.0
+2025-02-21,ORD0026,Smartphone,Electronics,Bengaluru,2,24576.0,49152.0
+2025-03-01,ORD0027,Desk,Furniture,Hyderabad,3,12432.0,37296.0
+2025-04-08,ORD0028,Laptop,Electronics,Coimbatore,4,50128.0,200512.0
+2025-05-15,ORD0029,Office Chair,Furniture,Mumbai,5,8296.0,41480.0
+2025-06-22,ORD0030,Monitor,Electronics,Chennai,1,14326.0,14326.0
+2025-07-02,ORD0031,Smartphone,Electronics,Bengaluru,2,24000.0,48000.0
+2025-08-09,ORD0032,Desk,Furniture,Hyderabad,3,12144.0,36432.0
+2025-09-16,ORD0033,Backpack,Accessories,Coimbatore,4,1638.4,6553.6
+2025-10-23,ORD0034,Headphones,Accessories,Mumbai,5,2590.0,12950.0
+2025-11-03,ORD0035,Monitor,Electronics,Chennai,1,13978.0,13978.0
+2025-12-10,ORD0036,Smartphone,Electronics,Bengaluru,2,23424.0,46848.0
+2025-01-17,ORD0037,Desk,Furniture,Hyderabad,3,11856.0,35568.0
+2025-02-24,ORD0038,Backpack,Accessories,Coimbatore,4,1600.0,6400.0
+2025-03-04,ORD0039,Headphones,Accessories,Mumbai,5,2530.0,12650.0
+2025-04-11,ORD0040,Keyboard,Accessories,Chennai,1,1843.2,1843.2
+2025-05-18,ORD0041,Laptop,Electronics,Bengaluru,2,53872.0,107744.0
+2025-06-25,ORD0042,Desk,Furniture,Hyderabad,3,11568.0,34704.0
+2025-07-05,ORD0043,Backpack,Accessories,Coimbatore,4,1561.6,6246.4
+2025-08-12,ORD0044,Headphones,Accessories,Mumbai,5,2470.0,12350.0
+2025-09-19,ORD0045,Keyboard,Accessories,Chennai,1,1800.0,1800.0
+2025-10-26,ORD0046,Laptop,Electronics,Bengaluru,2,52624.0,105248.0
+2025-11-06,ORD0047,Office Chair,Furniture,Hyderabad,3,8704.0,26112.0
+2025-12-13,ORD0048,Monitor,Electronics,Coimbatore,4,15022.0,60088.0
+2025-01-20,ORD0049,Headphones,Accessories,Mumbai,5,2410.0,12050.0
+2025-02-27,ORD0050,Keyboard,Accessories,Chennai,1,1756.8,1756.8
+2025-03-07,ORD0051,Laptop,Electronics,Bengaluru,2,51376.0,102752.0
+2025-04-14,ORD0052,Office Chair,Furniture,Hyderabad,3,8500.0,25500.0
+2025-05-21,ORD0053,Monitor,Electronics,Coimbatore,4,14674.0,58696.0
+2025-06-01,ORD0054,Smartphone,Electronics,Mumbai,5,24576.0,122880.0
+2025-07-08,ORD0055,Desk,Furniture,Chennai,1,12432.0,12432.0
+2025-08-15,ORD0056,Laptop,Electronics,Bengaluru,2,50128.0,100256.0
+2025-09-22,ORD0057,Office Chair,Furniture,Hyderabad,3,8296.0,24888.0
+2025-10-02,ORD0058,Monitor,Electronics,Coimbatore,4,14326.0,57304.0
+2025-11-09,ORD0059,Smartphone,Electronics,Mumbai,5,24000.0,120000.0
+2025-12-16,ORD0060,Desk,Furniture,Chennai,1,12144.0,12144.0
+2025-01-23,ORD0061,Backpack,Accessories,Bengaluru,2,1638.4,3276.8
+2025-02-03,ORD0062,Headphones,Accessories,Hyderabad,3,2590.0,7770.0
+2025-03-10,ORD0063,Monitor,Electronics,Coimbatore,4,13978.0,55912.0
+2025-04-17,ORD0064,Smartphone,Electronics,Mumbai,5,23424.0,117120.0
+2025-05-24,ORD0065,Desk,Furniture,Chennai,1,11856.0,11856.0
+2025-06-04,ORD0066,Backpack,Accessories,Bengaluru,2,1600.0,3200.0
+2025-07-11,ORD0067,Headphones,Accessories,Hyderabad,3,2530.0,7590.0
+2025-08-18,ORD0068,Keyboard,Accessories,Coimbatore,4,1843.2,7372.8
+2025-09-25,ORD0069,Laptop,Electronics,Mumbai,5,53872.0,269360.0
+2025-10-05,ORD0070,Desk,Furniture,Chennai,1,11568.0,11568.0
+2025-11-12,ORD0071,Backpack,Accessories,Bengaluru,2,1561.6,3123.2
+2025-12-19,ORD0072,Headphones,Accessories,Hyderabad,3,2470.0,7410.0
+2025-01-26,ORD0073,Keyboard,Accessories,Coimbatore,4,1800.0,7200.0
+2025-02-06,ORD0074,Laptop,Electronics,Mumbai,5,52624.0,263120.0
+2025-03-13,ORD0075,Office Chair,Furniture,Chennai,1,8704.0,8704.0
+2025-04-20,ORD0076,Monitor,Electronics,Bengaluru,2,15022.0,30044.0
+2025-05-27,ORD0077,Headphones,Accessories,Hyderabad,3,2410.0,7230.0
+2025-06-07,ORD0078,Keyboard,Accessories,Coimbatore,4,1756.8,7027.2
+2025-07-14,ORD0079,Laptop,Electronics,Mumbai,5,51376.0,256880.0
+2025-08-21,ORD0080,Office Chair,Furniture,Chennai,1,8500.0,8500.0
+2025-09-01,ORD0081,Monitor,Electronics,Bengaluru,2,14674.0,29348.0
+2025-10-08,ORD0082,Smartphone,Electronics,Hyderabad,3,24576.0,73728.0
+2025-11-15,ORD0083,Desk,Furniture,Coimbatore,4,12432.0,49728.0
+2025-12-22,ORD0084,Laptop,Electronics,Mumbai,5,50128.0,250640.0
+2025-01-02,ORD0085,Office Chair,Furniture,Chennai,1,8296.0,8296.0
+2025-02-09,ORD0086,Monitor,Electronics,Bengaluru,2,14326.0,28652.0
+2025-03-16,ORD0087,Smartphone,Electronics,Hyderabad,3,24000.0,72000.0
+2025-04-23,ORD0088,Desk,Furniture,Coimbatore,4,12144.0,48576.0
+2025-05-03,ORD0089,Backpack,Accessories,Mumbai,5,1638.4,8192.0
+2025-06-10,ORD0090,Headphones,Accessories,Chennai,1,2590.0,2590.0
+2025-07-17,ORD0091,Monitor,Electronics,Bengaluru,2,13978.0,27956.0
+2025-08-24,ORD0092,Smartphone,Electronics,Hyderabad,3,23424.0,70272.0
+2025-09-04,ORD0093,Desk,Furniture,Coimbatore,4,11856.0,47424.0
+2025-10-11,ORD0094,Backpack,Accessories,Mumbai,5,1600.0,8000.0
+2025-11-18,ORD0095,Headphones,Accessories,Chennai,1,2530.0,2530.0
+2025-12-25,ORD0096,Keyboard,Accessories,Bengaluru,2,1843.2,3686.4
+2025-01-05,ORD0097,Laptop,Electronics,Hyderabad,3,53872.0,161616.0
+2025-02-12,ORD0098,Desk,Furniture,Coimbatore,4,11568.0,46272.0
+2025-03-19,ORD0099,Backpack,Accessories,Mumbai,5,1561.6,7808.0
+2025-04-26,ORD0100,Headphones,Accessories,Chennai,1,2470.0,2470.0
+2025-05-06,ORD0101,Keyboard,Accessories,Bengaluru,2,1800.0,3600.0
+2025-06-13,ORD0102,Laptop,Electronics,Hyderabad,3,52624.0,157872.0
+2025-07-20,ORD0103,Office Chair,Furniture,Coimbatore,4,8704.0,34816.0
+2025-08-27,ORD0104,Monitor,Electronics,Mumbai,5,15022.0,75110.0
+2025-09-07,ORD0105,Headphones,Accessories,Chennai,1,2410.0,2410.0
+2025-10-14,ORD0106,Keyboard,Accessories,Bengaluru,2,1756.8,3513.6
+2025-11-21,ORD0107,Laptop,Electronics,Hyderabad,3,51376.0,154128.0
+2025-12-01,ORD0108,Office Chair,Furniture,Coimbatore,4,8500.0,34000.0
+2025-01-08,ORD0109,Monitor,Electronics,Mumbai,5,14674.0,73370.0
+2025-02-15,ORD0110,Smartphone,Electronics,Chennai,1,24576.0,24576.0
+2025-03-22,ORD0111,Desk,Furniture,Bengaluru,2,12432.0,24864.0
+2025-04-02,ORD0112,Laptop,Electronics,Hyderabad,3,50128.0,150384.0
+2025-05-09,ORD0113,Office Chair,Furniture,Coimbatore,4,8296.0,33184.0
+2025-06-16,ORD0114,Monitor,Electronics,Mumbai,5,14326.0,71630.0
+2025-07-23,ORD0115,Smartphone,Electronics,Chennai,1,24000.0,24000.0
+2025-08-03,ORD0116,Desk,Furniture,Bengaluru,2,12144.0,24288.0
+2025-09-10,ORD0117,Backpack,Accessories,Hyderabad,3,1638.4,4915.2
+2025-10-17,ORD0118,Headphones,Accessories,Coimbatore,4,2590.0,10360.0
+2025-11-24,ORD0119,Monitor,Electronics,Mumbai,5,13978.0,69890.0
+2025-12-04,ORD0120,Smartphone,Electronics,Chennai,1,23424.0,23424.0
+2025-01-11,ORD0121,Desk,Furniture,Bengaluru,2,11856.0,23712.0
+2025-02-18,ORD0122,Backpack,Accessories,Hyderabad,3,1600.0,4800.0
+2025-03-25,ORD0123,Headphones,Accessories,Coimbatore,4,2530.0,10120.0
+2025-04-05,ORD0124,Keyboard,Accessories,Mumbai,5,1843.2,9216.0
+2025-05-12,ORD0125,Laptop,Electronics,Chennai,1,53872.0,53872.0
+2025-06-19,ORD0126,Desk,Furniture,Bengaluru,2,11568.0,23136.0
+2025-07-26,ORD0127,Backpack,Accessories,Hyderabad,3,1561.6,4684.8
+2025-08-06,ORD0128,Headphones,Accessories,Coimbatore,4,2470.0,9880.0
+2025-09-13,ORD0129,Keyboard,Accessories,Mumbai,5,1800.0,9000.0
+2025-10-20,ORD0130,Laptop,Electronics,Chennai,1,52624.0,52624.0
+2025-11-27,ORD0131,Office Chair,Furniture,Bengaluru,2,8704.0,17408.0
+2025-12-07,ORD0132,Monitor,Electronics,Hyderabad,3,15022.0,45066.0
+2025-01-14,ORD0133,Headphones,Accessories,Coimbatore,4,2410.0,9640.0
+2025-02-21,ORD0134,Keyboard,Accessories,Mumbai,5,1756.8,8784.0
+2025-03-01,ORD0135,Laptop,Electronics,Chennai,1,51376.0,51376.0
+2025-04-08,ORD0136,Office Chair,Furniture,Bengaluru,2,8500.0,17000.0
+2025-05-15,ORD0137,Monitor,Electronics,Hyderabad,3,14674.0,44022.0
+2025-06-22,ORD0138,Smartphone,Electronics,Coimbatore,4,24576.0,98304.0
+2025-07-02,ORD0139,Desk,Furniture,Mumbai,5,12432.0,62160.0
+2025-08-09,ORD0140,Laptop,Electronics,Chennai,1,50128.0,50128.0
+2025-09-16,ORD0141,Office Chair,Furniture,Bengaluru,2,8296.0,16592.0
+2025-10-23,ORD0142,Monitor,Electronics,Hyderabad,3,14326.0,42978.0
+2025-11-03,ORD0143,Smartphone,Electronics,Coimbatore,4,24000.0,96000.0
+2025-12-10,ORD0144,Desk,Furniture,Mumbai,5,12144.0,60720.0
+2026-01-17,ORD0145,Backpack,Accessories,Chennai,1,1638.4,1638.4
+2026-02-24,ORD0146,Headphones,Accessories,Bengaluru,2,2590.0,5180.0
+2026-03-04,ORD0147,Monitor,Electronics,Hyderabad,3,13978.0,41934.0
+2026-04-11,ORD0148,Smartphone,Electronics,Coimbatore,4,23424.0,93696.0
+2026-05-18,ORD0149,Desk,Furniture,Mumbai,5,11856.0,59280.0
+2026-06-25,ORD0150,Backpack,Accessories,Chennai,1,1600.0,1600.0
+2026-07-05,ORD0151,Headphones,Accessories,Bengaluru,2,2530.0,5060.0
+2026-08-12,ORD0152,Keyboard,Accessories,Hyderabad,3,1843.2,5529.6
+2026-09-19,ORD0153,Laptop,Electronics,Coimbatore,4,53872.0,215488.0
+2026-10-26,ORD0154,Desk,Furniture,Mumbai,5,11568.0,57840.0
+2026-11-06,ORD0155,Backpack,Accessories,Chennai,1,1561.6,1561.6
+2026-12-13,ORD0156,Headphones,Accessories,Bengaluru,2,2470.0,4940.0
+2026-01-20,ORD0157,Keyboard,Accessories,Hyderabad,3,1800.0,5400.0
+2026-02-27,ORD0158,Laptop,Electronics,Coimbatore,4,52624.0,210496.0
+2026-03-07,ORD0159,Office Chair,Furniture,Mumbai,5,8704.0,43520.0
+2026-04-14,ORD0160,Monitor,Electronics,Chennai,1,15022.0,15022.0
+2026-05-21,ORD0161,Headphones,Accessories,Bengaluru,2,2410.0,4820.0
+2026-06-01,ORD0162,Keyboard,Accessories,Hyderabad,3,1756.8,5270.4
+2026-07-08,ORD0163,Laptop,Electronics,Coimbatore,4,51376.0,205504.0
+2026-08-15,ORD0164,Office Chair,Furniture,Mumbai,5,8500.0,42500.0
+2026-09-22,ORD0165,Monitor,Electronics,Chennai,1,14674.0,14674.0
+2026-10-02,ORD0166,Smartphone,Electronics,Bengaluru,2,24576.0,49152.0
+2026-11-09,ORD0167,Desk,Furniture,Hyderabad,3,12432.0,37296.0
+2026-12-16,ORD0168,Laptop,Electronics,Coimbatore,4,50128.0,200512.0
+2026-01-23,ORD0169,Office Chair,Furniture,Mumbai,5,8296.0,41480.0
+2026-02-03,ORD0170,Monitor,Electronics,Chennai,1,14326.0,14326.0
+2026-03-10,ORD0171,Smartphone,Electronics,Bengaluru,2,24000.0,48000.0
+2026-04-17,ORD0172,Desk,Furniture,Hyderabad,3,12144.0,36432.0
+2026-05-24,ORD0173,Backpack,Accessories,Coimbatore,4,1638.4,6553.6
+2026-06-04,ORD0174,Headphones,Accessories,Mumbai,5,2590.0,12950.0
+2026-07-11,ORD0175,Monitor,Electronics,Chennai,1,13978.0,13978.0
+2026-08-18,ORD0176,Smartphone,Electronics,Bengaluru,2,23424.0,46848.0
+2026-09-25,ORD0177,Desk,Furniture,Hyderabad,3,11856.0,35568.0
+2026-10-05,ORD0178,Backpack,Accessories,Coimbatore,4,1600.0,6400.0
+2026-11-12,ORD0179,Headphones,Accessories,Mumbai,5,2530.0,12650.0
+2026-12-19,ORD0180,Keyboard,Accessories,Chennai,1,1843.2,1843.2
